@@ -1,0 +1,38 @@
+###Create records
+
+POST http://127.0.0.1:8000/countries/
+Content-type: application/json
+
+{
+  "name": "Canada",
+  "capital": "Ottawa",
+  "region": "Americas",
+  "subregion": "Northern America",
+  "population": 38000000,
+  "area": 9984670,
+  "currency": "CAD",
+  "language": "English",
+  "is_independent": true
+}
+
+###List records and Filter Record.........
+
+GET http://127.0.0.1:8000/countries?region=Asia&population_gt=100000000
+Accept: application/json
+
+
+###Retrive records
+
+GET http://127.0.0.1:8000/countrie/2/
+Accept: application/json
+
+###update record
+PUT http://127.0.0.1:8000/countrie/1/
+Content-Type: application/json
+
+{
+    "language" : "malayalam"
+}
+
+### delete record
+DELETE http://127.0.0.1:8000/countrie/1/
